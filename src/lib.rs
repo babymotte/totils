@@ -10,6 +10,9 @@ pub mod trace_collector;
 #[cfg(feature = "while_select")]
 pub mod while_select;
 
+#[cfg(feature = "peekable_mpsc")]
+pub mod peekable_mpsc;
+
 pub trait CancelOn {
     type Output;
     fn or_cancel_on(self, cancel: impl Future) -> impl Future<Output = Option<Self::Output>>;

@@ -22,6 +22,7 @@ miette = { version = "7.6", features = ["fancy"] }
 [features]
 default = []
 while_select = ["tokio/macros", "tokio/rt", "tokio/sync"]
+peekable_mpsc = ["tokio/sync"]
 mpsc_multiplexer = ["tokio/macros", "tokio/time", "tracing", "paste"]
 trace_collector = ["tracing", "tracing-subscriber", "tokio/sync"]
 
