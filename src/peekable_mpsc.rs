@@ -48,7 +48,7 @@ impl<T> PeekableReceiver<T> {
         }
     }
 
-    pub async fn push_back(&mut self, item: T) {
+    pub fn push_back(&mut self, item: T) {
         if self.head.is_some() {
             panic!(
                 "elements can only be pushed back into the queue after popping, not after peeking"
