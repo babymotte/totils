@@ -1,6 +1,6 @@
 [package]
 name = "totils"
-version = "1.5.2"
+version = "1.5.3"
 edition = "2024"
 authors = ["Michael Bachmann <mbachmann@bbmsoft.net>"]
 description = "Re-usable patterns for tokio based async applications."
